@@ -1,5 +1,7 @@
 # Code Review Bot
 
+[![AI Code Review](https://github.com/kunjexe/code-review-bot/actions/workflows/review.yml/badge.svg)](https://github.com/kunjexe/code-review-bot/actions/workflows/review.yml) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
 A GitHub Actions bot that automatically reviews pull requests using AI. When a PR is opened or updated, it fetches the diff, sends it to an LLM for analysis, and posts the review as a PR comment.
 
 ## How it works
